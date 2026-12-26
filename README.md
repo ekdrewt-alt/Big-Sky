@@ -2,7 +2,7 @@
 
 A complete weather app with a living 3D landscape. The sky you see is the weather you get: real sun and moon, clouds, rain, snow, fog, storms and northern lights, drawn live over a village by a lake.
 
-**[Download Big Sky v1.0 for Android](../../releases/latest)** · 🇫🇷 En français, l'application s'appelle **Grand Ciel**.
+**[Open Big Sky in your browser](https://ekdrewt-alt.github.io/Big-Sky/)** · **[Download it for Android](../../releases/latest)** · 🇫🇷 En français, l'application s'appelle **Grand Ciel**.
 
 ![The village at sunset](docs/sunset.jpg)
 
@@ -44,7 +44,9 @@ It needs Android 8 or later. Location is only used if you tap the location butto
 
 ## Run on a computer
 
-There is nothing to install or build. Download the code, then on Windows:
+The quickest way is the [online version](https://ekdrewt-alt.github.io/Big-Sky/): nothing to install, on a computer, iPhone or Android phone.
+
+To run your own copy, download the code, then on Windows:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File serve.ps1

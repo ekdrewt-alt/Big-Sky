@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Big Sky weather</title>
+<meta name="description" content="Live weather in a 3D landscape that follows the real sky: forecast, radar, alerts, and a studio to invent your own weather." data-fra="Météo en direct dans un décor 3D qui vit au rythme du vrai ciel : prévisions, radar, vigilance, et un studio pour inventer sa propre météo.">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='38' cy='26' r='15' fill='%23ffc24b'/%3E%3Cpath transform='translate(2 16)' fill='%23fff' d='M16 40a11 11 0 0 1-1.400-21.900A15 15 0 0 1 43 14.600 12.800 12.800 0 0 1 46 40Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@300..800&family=Red+Hat+Text:wght@400..700&display=swap">
+<script src="js/i18n.js"></script>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/radar.css"><link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="scrim" aria-hidden="true"></div>
+
+<div id="loader"><div><p class="ld-n" data-fr="Grand Ciel">Big Sky</p><div class="ld-b"><i id="ldBar"></i></div><p id="ldTxt" data-fr="Ouverture du ciel">Opening the sky</p></div></div>
+<script>page()</script>
+
+<header id="top">
+  <a class="brand" href="#hero" data-fr="Grand Ciel">Big Sky</a>
+  <div class="search"><span id="icS"></span><input id="q" type="search" data-fra="Chercher une ville" placeholder="Search for a city" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="res" aria-label="Search for a city"><button id="geo" class="ib" title="Locate me" aria-label="Locate me" data-fra="Me localiser"></button><div id="res" role="listbox"></div></div>
+  <div class="mode" role="group" aria-label="Mode"><button id="mR" aria-pressed="true" data-fr="Réel">Real</button><button id="mF" aria-pressed="false" data-fr="Fictif">Fictional</button></div>
+  <nav class="acts"><button id="bSnd" class="ib" aria-label="Sound" data-fra="Son"></button><button id="bCine" class="ib" title="Cinema: just the scenery (H)" aria-label="Cinema: just the scenery (H)" data-fra="Cinéma : le décor seul (H)"></button><button id="bSet" class="ib" title="Settings" aria-label="Settings" data-fra="Réglages"></button></nav>
+</header>
+
+<div id="app">
+  <section id="hero">
+    <div class="now">
+      <p class="place" data-break><span id="hPin"></span><span id="hName">…</span><button id="hFav" class="ib sm" aria-label="Add to favourites" data-fra="Ajouter aux favoris"></button></p>
+      <p class="sub" id="hSub" data-break></p>
+      <div class="big"><span id="hTemp" aria-live="off">–</span></div>
+      <p class="cond" id="hCond" data-break></p>
+      <p class="feel" id="hFeel" data-break></p>
+      <p class="story" id="hStory" data-break></p>
+      <p class="hbtn" data-break><button id="bRad" class="pill"></button><button id="bMon" class="pill"></button><button id="bTalk" class="pill"></button><button id="bNow" class="pill" hidden></button></p>
+    </div>
+    <div class="side"><div id="hAlert"></div><div id="hMini" class="mini" data-break></div></div>
+    <div id="ribbon" class="glass" data-break><button id="play" aria-label="Play time-lapse" data-fra="Lancer l’accéléré"></button><div class="rbx"><svg id="rib" role="slider" tabindex="0" aria-label="Time shown" data-fra="Heure affichée" aria-valuemin="0" aria-valuemax="48" aria-valuenow="0"></svg></div></div>
+  </section>
+
+  <main id="cards">
+    <section class="glass w12" id="cHour"></section>
+    <section class="glass w12" id="cDays"></section>
+    <section class="glass w12" id="cMonth"></section>
+    <div id="tiles" class="w12"></div>
+    <section class="glass w8" id="cMap"></section>
+    <section class="glass w4" id="cAlert"></section>
+    <section class="glass w7" id="cClim"></section>
+    <section class="glass w5" id="cAct"></section>
+    <section class="glass w12" id="cCity"></section>
+  </main>
+  <footer id="foot"></footer>
+</div>
+
+<aside id="studio" aria-label="Fiction studio" data-fra="Studio fictif" hidden></aside>
+<div id="settings" class="glass" hidden></div>
+<div id="banner" role="status" hidden></div>
+<button id="bMod" class="pill"></button>
+<button id="bUn" class="pill" hidden data-fr="Afficher l’interface">Show the interface</button>
+<div id="tip" role="tooltip"></div><div id="toast" role="status"></div>
+
+<script>page()</script>
+<script src="js/mobile.js"></script><script src="js/util.js"></script><script src="js/shaders.js"></script><script src="js/world.js"></script><script src="js/scene.js"></script><script src="js/audio.js"></script><script src="js/data.js"></script><script src="js/ui.js"></script><script src="js/cities.js"></script><script src="js/storm.js"></script><script src="js/radar-gl.js"></script><script src="js/radar.js"></script><script src="js/month.js"></script><script src="js/studio.js"></script><script src="js/main.js"></script>
+</body>
+</html>

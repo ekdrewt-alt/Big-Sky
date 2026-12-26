@@ -1,0 +1,7 @@
+# Signing key and its password: never publish them
+android/key/
+*.p12
+# Built apps are attached to the releases
+*.apk
+# Local tools
+.claude/

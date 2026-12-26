@@ -1,0 +1,15 @@
+/* Application Android : le décor passe sous les barres du téléphone, les commandes restent en dehors (--st haut, --sb bas) */
+:root{--st:0px;--sb:0px}
+.apk body{-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+.apk #top{padding-top:calc(12px + var(--st))}.apk #hero{padding-top:calc(88px + var(--st));padding-bottom:calc(18px + var(--sb))}.apk #foot{padding-bottom:calc(24px + var(--sb))}
+.apk #settings{top:calc(76px + var(--st));max-height:calc(100vh - 100px - var(--st) - var(--sb))}.apk #banner,.apk #bMod{top:calc(80px + var(--st))}.apk #bUn{bottom:calc(20px + var(--sb))}.apk #toast{bottom:calc(26px + var(--sb))}
+.apk #studio{top:calc(80px + var(--st));bottom:calc(14px + var(--sb))}.apk #cMonth,.apk #cMap{scroll-margin-top:calc(90px + var(--st))}
+.apk .full .rtop,.apk .full .rzo{top:calc(12px + var(--st))}.apk .full .rmsg{top:calc(68px + var(--st))}.apk .full .rtime{bottom:calc(14px + var(--sb))}.apk .full .rleg{bottom:calc(112px + var(--sb))}.apk .full .rscale{bottom:calc(114px + var(--sb))}.apk .rsh{padding-top:calc(14px + var(--st))}.apk .rbody{padding-bottom:calc(26px + var(--sb))}
+@media(max-width:1100px){.apk #studio{top:auto;bottom:calc(10px + var(--sb))}}
+@media(max-width:900px){.apk .rsh{padding-top:4px}.apk .rside{transform:translateY(calc(100% - 74px - var(--sb)))}.apk .rside.up{transform:none}.apk .full .rtime{bottom:calc(84px + var(--sb))}.apk .full .rleg{bottom:calc(192px + var(--sb))}.apk .full .rscale{bottom:calc(196px + var(--sb))}}
+@media(max-width:760px){.apk #hero{padding-top:calc(140px + var(--st))}.apk #settings{top:calc(130px + var(--st));max-height:calc(100vh - 154px - var(--st) - var(--sb))}.apk #banner,.apk #bMod{top:calc(134px + var(--st))}.apk #cMonth,.apk #cMap{scroll-margin-top:calc(122px + var(--st))}}
+@media(max-width:560px){.apk .full .rleg{bottom:calc(210px + var(--sb))}.apk .full .rscale{bottom:calc(214px + var(--sb))}}
+/* Téléphone couché : on garde de la carte au-dessus de la feuille */
+@media(max-width:900px) and (max-height:480px){.rside{height:86vh}.full .rleg{display:none}}
+@media(hover:none){.rhr button,.rspd,.rth .seg button{min-height:36px}}
+.apk .rside .rsq{transition:opacity .2s}@media(max-width:900px){.apk .rside:not(.up) .rsq,.apk .rside:not(.up) .rbody{opacity:0}}

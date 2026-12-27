@@ -1,6 +1,6 @@
 ﻿# Builds BigSky.apk with this machine's Java and Android Studio (nothing is downloaded).
 # For an update: raise -Code and keep the "key" folder (never publish it): phones refuse an update signed with another key.
-param([int]$Code = 2, [string]$Version = '1.0', [string]$Studio = 'C:\Program Files\Android\Android Studio')
+param([int]$Code = 3, [string]$Version = '1.05', [string]$Studio = 'C:\Program Files\Android\Android Studio')
 $ErrorActionPreference = 'Stop'
 $here = $PSScriptRoot; $site = Split-Path $here; $tmp = Join-Path ([IO.Path]::GetTempPath()) ('bigsky-' + $PID)
 $fw = "$Studio\plugins\design-tools\lib\layoutlib.jar"; $r8 = "$Studio\plugins\android\lib\r8.jar"
